@@ -1,0 +1,22 @@
+{
+  "name": "smart-job-search-engine",
+  "version": "1.0.0",
+  "description": "A web-based job search application that fetches live internship opportunities in India using the Himalayas Jobs API.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "job-search",
+    "internship",
+    "javascript",
+    "nodejs",
+    "express"
+  ],
+  "author": "Rishav Singh",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

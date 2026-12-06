@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Job Search Engine</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2>SmartJobs</h2>
+
+             <ul>
+               <li><a href="#home">Home</a></li>
+               <li><a href="#jobs">Find Jobs</a></li>
+               <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Find Your Dream Job</h1>
+        <p>Discover internships and job opportunities for your career.</p>
+
+        <!-- Search Bar -->
+        <div class="search-container">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Enter job title or skills"
+          >
+          <button id="searchBtn">Search Jobs</button>
+        </div>
+    </section>
+
+    <!-- Job Categories -->
+    <section class="categories">
+        <h2>Explore Job Categories</h2>
+        <div class="category-list">
+          <button class="category-btn" data-category="all">All Jobs</button>
+          <button class="category-btn" data-category="frontend">Frontend</button>
+          <button class="category-btn" data-category="backend">Backend</button>
+          <button class="category-btn" data-category="fullstack">Full Stack</button>
+          <button class="category-btn" data-category="python">Python</button>
+          <button class="category-btn" data-category="internship">Internships</button>
+          <button class="category-btn" data-category="software">Software & IT</button>
+        </div>
+        
+    </section>
+
+    <!-- Job Listings -->
+    <section class="jobs" id="jobs">
+        <h2>Latest Opportunities</h2>
+
+        <div class="job-container" id="jobcontainer">
+            <p id="noJobsMessage" style="display: none;">
+               No jobs found. Try another search!
+            </p>
+
+            <div class="job-card">
+                <h3>Frontend Developer Intern</h3>
+                <p>Company: Tech Solutions</p>
+                <p>Location: Remote</p>
+                <p>Skills: HTML, CSS, JavaScript</p>
+                <p>Category: Frontend, Internship</p>
+                
+                <button class="view-details-btn">View Details</button>
+
+                <button class="save-job-btn">Save Job</button>
+
+                <br><br>
+                
+                <label>Application Status:</label>
+
+                <select class="application-status">
+                   <option value="not-applied">Not Applied</option>
+                   <option value="applied">Applied</option>
+                   <option value="interview">Interview</option>
+                   <option value="selected">Selected</option>
+                   <option value="rejected">Rejected</option>
+                </select>
+            </div>
+
+            <div class="job-card">
+                <h3>Python Developer Intern</h3>
+                <p>Company: CodeTech</p>
+                <p>Location: Bengaluru</p>
+                <p>Skills: Python, SQL</p>
+                <P>Category: Python, Internship</P>
+                
+                <button class="view-details-btn">View Details</button>
+                
+                <button class="save-job-btn">Save Job</button>
+
+                <br><br>
+
+                <label>Application Status:</label>
+
+               <select class="application-status">
+                 <option value="not-applied">Not Applied</option>
+                 <option value="applied">Applied</option>
+                 <option value="interview">Interview</option>
+                 <option value="selected">Selected</option>
+                 <option value="rejected">Rejected</option>
+              </select>
+            </div>
+
+            <div class="job-card">
+                <h3>Backend Developer Intern</h3>
+                <p>Company: WebWorks</p>
+                <p>Location: Remote</p>
+                <p>Skills: Node.js,Express.js,Python,Java,SQL,API,Git and GitHub</p>
+                <p>Category: Backend, Internship</p>
+    
+                <button class="view-details-btn">View Details</button>
+
+                <button class="save-job-btn">Save Job</button>
+
+                <br><br>
+
+                <label>Application Status:</label>
+
+                <select class="application-status">
+                  <option value="not-applied">Not Applied</option>
+                  <option value="applied">Applied</option>
+                  <option value="interview">Interview</option>
+                  <option value="selected">Selected</option>
+                 <option value="rejected">Rejected</option>
+               </select>
+            </div>
+              
+
+            <div class="job-card">
+                <h3>Full Stack Developer Intern</h3>
+                <p>Company: WebWorks</p>
+                <p>Location: Remote</p>
+                <p>Skills: HTML, CSS, JavaScript</p>
+                <p>Category: Full Stack, Internship</p>
+            
+                <button class="view-details-btn">View Details</button>
+
+                <button class="save-job-btn">Save Job</button>
+
+                <br><br>
+
+                <label>Application Status:</label>
+
+               <select class="application-status">
+                 <option value="not-applied">Not Applied</option>
+                 <option value="applied">Applied</option>
+                 <option value="interview">Interview</option>
+                 <option value="selected">Selected</option>
+                 <option value="rejected">Rejected</option>
+              </select>
+            </div>
+            
+
+        </div>
+    </section>
+
+       <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About SmartJobs</h2>
+        <p>
+           SmartJobs is a job search platform designed to help
+           users explore internships and job opportunities.
+           Users can search jobs, filter categories, save jobs,
+           and track their application status.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 SmartJobs. Built for learning and career growth.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
